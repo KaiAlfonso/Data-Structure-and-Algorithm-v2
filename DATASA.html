@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>DSA Logic Visualizer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="DATASA.css">
+    <link rel="icon" type="image/x-icon" href="DSA.png">
+  </head>
+  <body id="body">
+    <div class="app-frame">
+      <aside class="sidebar" aria-label="Primary">
+        <div class="brand">
+          <h1 class="brand-title">DSA LOGIC VISUALIZER</h1>
+          <p class="brand-subtitle">Visual solution to all & easy coding questions.</p>
+        </div>
+
+        <nav class="nav" role="navigation" aria-label="Sidebar">
+          <div class="nav-group">
+            <a href="#dashboard-panel" class="nav-item is-active" aria-current="page" data-target="dashboard-panel">Dashboard</a>
+          
+            <section class="form-section">
+              <form>
+                <p>Select one and press Start.</p>
+                <label for="algorithms">Algorithm:</label>
+                <select id="algorithm">
+                  <option value="selection sort">Selection sort</option>
+                  <option value="binary insertion sort">Binary Insertion sort</option>
+                  <option value="quick sort">Quick sort</option>
+                  <option value="merge sort">Merge sort</option>
+                  <option value="in-place merge sort">In-place merge sort</option>
+                  <option value="heap sort">Heap sort</option>
+                  <option value="tournament sort">Tournament sort</option>
+                  <option value="tree sort">Tree sort</option>
+                  <option value="block sort (approx)">Block sort (approx)</option>
+                  <option value="smooth sort (approx)">smooth sort (approx)</option>
+                  <option value="tim sort (simplified)">Tim sort (simplified)</option>
+                  <option value="patience sort">Patience sort</option>
+                  <option value="intro sort">Intro sort</option>
+                </select>
+          
+                <label for="array-size">Array size</label>
+                <input type="range" id="size" min="5" max="100" value="50">
+                <label for="speed">Speed</label>
+                <input type="range" id="speed" min="0" max="1000" value="500">
+
+                <center>
+                  <button id="shuffle" type="button">Shuffle</button>
+                  <button id="start" type="button">Start</button>
+                  <button id="stop" type="button">Stop</button>
+                </center>
+              </form>
+            </section>
+          </div>
+
+          <div class="nav-group">
+            <a href="#about-panel" class="nav-item" data-target="about-panel">About Us</a>
+          </div>
+
+          <div class="nav-group">
+            <a href="#" class="nav-item">Brightness</a> 
+            <button onclick="toggleMode()" class="light-box" id="theme-toggle" type="button" aria-pressed="false" aria-label="Toggle theme">Dark Mode</button>
+          </div>
+        </nav>
+      </aside>
+
+      <main>
+        <section id="dashboard-panel" class="panel">
+          <h1>Dashboard</h1>
+            <div class="content-viewport" id="board" aria-label="Visualization area">
+              <!-- Visualization content goes here -->
+            </div>
+
+            <footer>
+              <small>Note: some advanced algorithms are provided as simplified working approximations for visualization.</small>
+            </footer>
+        </section>
+
+        <section id="about-panel" class="panel" hidden aria-label="About Us">
+            <h1>ABOUT US</h1>
+            <p>The members for the Data Structure and Algorithm Project</p>
+            <svg id="org-links" class="org-links" aria-hidden="true"></svg>
+
+            <div class="container">
+                <div class="PROFILE" id="ceo">
+                  <img src="" alt="Marc Buday">
+                  <h3>Marc Buday</h3>
+                  <p>Leader</p>
+                </div> 
+                <div class="PROFILE report">
+                    <img src="Zairiel John Laab.jpg" alt="Zairiel John Spencer L. Laab">
+                    <h3>Zairiel John Spencer L. Laab</h3>
+                    <p>Member</p>
+                </div>
+            </div>
+        </section>
+      </main>
+    </div>
+    
+    <script src="visualizer.js"></script>
+  
+  </body>
+</html>
